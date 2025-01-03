@@ -7,12 +7,12 @@
 `sudo apt install -y docker-ce docker-ce-cli containerd.io`
 *   Verify Docker installation: `docker build -t Bobi-backend`  
     `Docker --version`
-![Dockor container .png](https://dev.azure.com/bobihealth/9d196bdc-e33c-4197-bed0-dd48cb22da36/_apis/wiki/wikis/dbb005b7-27c1-4ed8-b51d-7eda91a7da98/pages/42/comments/attachments/47d23c87-b308-4a3f-894f-fe190da44b04)
+![![Dockor container .png](https://dev.azure.com/bobihealth/9d196bdc-e33c-4197-bed0-dd48cb22da36/_apis/wiki/wikis/dbb005b7-27c1-4ed8-b51d-7eda91a7da98/pages/42/comments/attachments/47d23c87-b308-4a3f-894f-fe190da44b04)](docker)
 
 **3. Build and Deploy Using Docker**  
 Ensure Docker is running, then execute the following steps:
 Build the Docker image:
-![image.png](/.attachments/image-2caa4c5b-a5b0-4bda-a988-29dd2764479a.png)
+![![image.png](/.attachments/image-2caa4c5b-a5b0-4bda-a988-29dd2764479a.png)](docker container)
 `docker build -t bobi-backend`  
 Start the container using Docker Compose (if docker-compose.yml is available):
 `docker-compose` up -d`  
@@ -20,7 +20,7 @@ Or, if using a single Docker container:
 `docker run -d -p 8000:8000 --name bobi-backend-container bobi-backend`
 ![Dockor container .png](https://dev.azure.com/bobihealth/9d196bdc-e33c-4197-bed0-dd48cb22da36/_apis/wiki/wikis/dbb005b7-27c1-4ed8-b51d-
 
-![image.png](/.attachments/image-1eaf8d92-072e-46ea-9829-3bfa7b294506.png)
+![![image.png](/.attachments/image-1eaf8d92-072e-46ea-9829-3bfa7b294506.png)](docker image)
 **4. Access the Services**  
 Here’s what services will be accessible after deployment:
 Alternative API schema (if configured):  
